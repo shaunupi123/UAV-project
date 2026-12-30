@@ -1,0 +1,14 @@
+.cache
+*.a
+fp-info-cache
+pdfa.xmpi
+cmake_install.cmake
+CMakeCache.txt
+CMakeFiles
+Makefile
+desktop client/#main_window.glade#
+desktop client/main_window.glade~
+desktop client/uav_desktop_control
+desktop client/libinih.a
+uav_project-backups
+git excluded
